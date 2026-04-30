@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DSA Visualizer — Bubble Sort</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <span class="logo">DSA<span class="accent">_</span>VISUALIZER</span>
+      <span class="tagline">Bubble Sort · Step-by-Step</span>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="panel" id="controls">
+
+      <div class="input-row">
+        <label for="arrayInput" class="field-label">ARRAY INPUT</label>
+        <div class="input-group">
+          <input
+            type="text"
+            id="arrayInput"
+            placeholder="e.g. 42, 17, 95, 6, 73"
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </div>
+      </div>
+
+      <div class="input-row">
+        <label for="speedRange" class="field-label">ANIMATION SPEED</label>
+        <div class="speed-row">
+          <span class="speed-label">SLOW</span>
+          <input type="range" id="speedRange" min="1" max="5" value="3" />
+          <span class="speed-label">FAST</span>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button id="btnRandom" class="btn btn-ghost">⟳ Random Array</button>
+        <button id="btnGenerate" class="btn btn-secondary">▣ Set Array</button>
+        <button id="btnSort" class="btn btn-primary" disabled>▶ Start Bubble Sort</button>
+
+        <!-- ✅ PAUSE BUTTON -->
+        <button id="btnPause" class="btn btn-secondary" disabled>⏸ Pause</button>
+
+        <button id="btnReset" class="btn btn-ghost" disabled>↺ Reset</button>
+      </div>
+
+    </section>
+
+    <div class="status-bar">
+      <span id="statusText" class="status-text">Ready — generate or enter an array to begin.</span>
+      <span id="stepCounter" class="step-counter">COMPARISONS: 0 &nbsp;|&nbsp; SWAPS: 0</span>
+    </div>
+
+    <section class="stage" id="stage">
+      <div class="bars-wrapper" id="barsWrapper">
+        <div class="empty-hint">
+          Enter an array above and click <strong>Set Array</strong> or <strong>Random Array</strong>
+        </div>
+      </div>
+    </section>
+
+    <div class="legend">
+      <span class="legend-dot idle"></span> Idle
+      <span class="legend-dot comparing"></span> Comparing
+      <span class="legend-dot swapping"></span> Swapping
+      <span class="legend-dot sorted"></span> Sorted
+    </div>
+
+  </main>
+
+  <footer>
+    <span>Built with plain HTML · CSS · JS &nbsp;|&nbsp; Beginner-friendly DSA project</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
